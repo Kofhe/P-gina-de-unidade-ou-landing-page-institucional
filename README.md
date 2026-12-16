@@ -15,10 +15,10 @@
 O layout foi projetado de forma modular para se adaptar às particularidades de cada loja, como selos de certificação (Pirelli / Continental) e status operacional (Aberta / Em breve).
 
 1. Unidade Autocenter Alphaville (Certificada Pirelli)
-<img src="dash/visao-geral.png" alt="Visão Geral">
+<img src="Imagens/alphaville.png" alt="Visão Geral">
 
 2. Unidade Autocenter Perdizes (Certificada Continental)
-<img src="dash/visao-geral.png" alt="Visão Geral">
+<img src="Imagens/perdizes.png" alt="Visão Geral">
 
 ---
 
