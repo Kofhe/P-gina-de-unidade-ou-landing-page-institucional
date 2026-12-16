@@ -22,25 +22,41 @@ O layout foi projetado de forma modular para se adaptar às particularidades de 
 
 ---
 
-✨ Funcionalidades e Destaques
+## ✨ Funcionalidades e Destaques
 
-• Design Modular (Split Card): Divisão visual clara entre a identidade da unidade (bloco institucional à esquerda) e os dados operacionais (bloco informativo à direita).
-• Badges Dinâmicas: Destaque para certificações específicas de cada loja (Autocenter Certificada Pirelli e Autocenter Certificada Continental).
-• Status em Destaque: Indicador visual de disponibilidade da unidade ("Aberta" ou "Inauguração — em breve").
-• Conversão Direta (CTAs): Botões estratégicos para Agendar visita e Como chegar.
-• Integração de Contato e Rotas: Link direto para atendimento via WhatsApp da loja e visualização rápida no Google Maps.
+> 🧩 **Design Modular (Split Card)**  
+> Divisão visual clara entre a identidade da unidade *(bloco institucional à esquerda)* e os dados operacionais *(bloco informativo à direita)*.
 
-🛠️ Tecnologias Utilizadas
+> 🏅 **Badges Dinâmicas**  
+> Destaque para certificações específicas de cada loja (`Autocenter Certificada Pirelli` e `Autocenter Certificada Continental`).
 
-• HTML5 — Estruturação semântica
-• CSS3 — Estilização, Grid/Flexbox e responsividade (ajuste aqui caso tenha usado Tailwind, Bootstrap, React, VTEX, etc.)
-• JavaScript — Interatividade e lógica de exibição (remova se for apenas HTML/CSS)
+> 🟢 **Status em Destaque**  
+> Indicador visual de disponibilidade da unidade (`Aberta` ou `Inauguração — em breve`).
+
+> 🎯 **Conversão Direta (CTAs)**  
+> Botões estratégicos para **Agendar visita** e **Como chegar**.
+
+> 📍 **Integração de Contato e Rotas**  
+> Link direto para atendimento via **WhatsApp** da loja e visualização rápida no **Google Maps**.
+
 ---
-👨‍💻 Autor
 
-Desenvolvido por Andreia — conecte-se comigo no LinkedIn!
-br
- </a>
-  <a href="https://linkedin.com/in/andreia-tereza-5479002a0" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+### 💻 Projeto desenvolvido: UX e Interface de Site
+<p
+<p align="center">
+<strong> HTML • CSS • UX/UI Design </strong>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Kofhe">
+    <img src="https://img.shields.io/badge/GitHub-Kofhe-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
+  <a href="https://www.linkedin.com/in/andreia-tereza-5479002a0/">
+    <img src="https://img.shields.io/badge/LinkedIn-Andreia%20Tereza-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+</p>
+<br>
+
+<p align="center">
+  💼 <strong>Projeto real desenvolvido e aplicado na prática</strong>
+</p>
