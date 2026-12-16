@@ -1,7 +1,7 @@
 ## 🚗 Tirestore — Páginas Institucionais de Unidades (Location Pages)
 <div align="left">
 
-### 💻 Desenvolvimento Web | HTML5 | CSS3 | JavaScript
+### 💻 Desenvolvimento Web | HTML5 | CSS3 
 
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" alt="HTML5">
 <img src="https://img.shields.io/badge/-CSS-000?logo=CSS" alt="CSS3">
